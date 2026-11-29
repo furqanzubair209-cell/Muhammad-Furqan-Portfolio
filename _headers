@@ -1,0 +1,6 @@
+/*.pdf
+  Content-Type: application/pdf
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Content-Type-Options: nosniff
+/pdfjs/*
+  Cache-Control: public, max-age=31536000, immutable

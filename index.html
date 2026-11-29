@@ -7,6 +7,7 @@
     <title>Muhammad Furqan | AI/ML & Full-Stack Developer</title>
     <meta name="description" content="Portfolio of Muhammad Furqan, a Computer Science undergraduate and AI/ML & Full-Stack developer specializing in intelligent systems and modern web engineering." />
     <meta name="author" content="Muhammad Furqan" />
+    <meta name="theme-color" content="#09090B" />
     <link rel="canonical" href="https://furqannewportfolio.netlify.app/" />
 
     <meta property="og:type" content="website" />
@@ -14,12 +15,14 @@
     <meta property="og:title" content="Muhammad Furqan | AI/ML & Full-Stack Developer" />
     <meta property="og:description" content="Computer Science undergraduate with hands-on experience in AI, Machine Learning, and full-stack web development." />
     <meta property="og:url" content="https://furqannewportfolio.netlify.app/" />
-    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image" content="https://furqannewportfolio.netlify.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Muhammad Furqan | AI/ML & Full-Stack Developer" />
     <meta name="twitter:description" content="Computer Science undergraduate specializing in AI, Machine Learning, and full-stack web development." />
-    <meta name="twitter:image" content="/og-image.png" />
+    <meta name="twitter:image" content="https://furqannewportfolio.netlify.app/og-image.png" />
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -30,7 +33,7 @@
       (function () {
         try {
           var t = localStorage.getItem("theme");
-          if (t === "light" || (!t && window.matchMedia("(prefers-color-scheme: light)").matches)) {
+          if (t === "light") {
             document.documentElement.setAttribute("data-theme", "light");
           }
         } catch (e) {}
@@ -54,9 +57,13 @@
         }
       }
     </script>
+    <script type="module" crossorigin src="/assets/index-DDDep4m3.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-NIPm7W97.css">
+    <link rel="stylesheet" href="/assets/theme-obsidian.css">
+    <script src="/assets/theme-obsidian.js" defer></script>
   </head>
   <body>
+    <div class="obs-curtain" aria-hidden="true"></div>
     <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

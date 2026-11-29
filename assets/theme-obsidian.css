@@ -1,0 +1,222 @@
+/* ==========================================================================
+   Obsidian Black + Crimson Red — premium theme layer
+   Palette lives in the :root variables of index-*.css.
+   This file adds: glassmorphism, glow, 3D tilt, particles, cursor glow,
+   hero reveal and page transition. Safe to tweak or delete independently.
+   ========================================================================== */
+
+/* ----- Ambient background -------------------------------------------------- */
+:root:not([data-theme=light]) body {
+  background:
+    radial-gradient(1100px 620px at 85% -8%, rgba(225, 29, 72, .13), transparent 62%),
+    radial-gradient(900px 560px at -10% 38%, rgba(127, 29, 29, .20), transparent 62%),
+    radial-gradient(800px 500px at 60% 105%, rgba(225, 29, 72, .08), transparent 60%),
+    var(--bg);
+  background-attachment: fixed;
+}
+#root { position: relative; z-index: 1; }
+
+/* Legible crimson tints for small text (pure #E11D48 / #7F1D1D are low-contrast as body-size text) */
+.text-\[var\(--primary\)\] { color: var(--primary-soft); }
+.text-\[var\(--secondary\)\] { color: var(--secondary-soft); }
+@media (hover: hover) {
+  .hover\:text-\[var\(--primary\)\]:hover,
+  .group-hover\:text-\[var\(--primary\)\]:is(:where(.group):hover *) { color: var(--primary-soft); }
+}
+
+/* ----- Gradient headline text with a slow shimmer ------------------------- */
+.gradient-text {
+  background-image: linear-gradient(110deg, #FB7185 0%, #E11D48 35%, #FFFFFF 50%, #E11D48 65%, #FB7185 100%);
+  background-size: 250% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: obs-shimmer 6s ease-in-out 1.4s infinite;
+}
+:root[data-theme=light] .gradient-text {
+  background-image: linear-gradient(110deg, #9F1239, #BE123C 50%, #E11D48);
+  background-size: 100% 100%;
+  animation: none;
+}
+@keyframes obs-shimmer {
+  0%, 55% { background-position: 100% 0; }
+  100%    { background-position: -100% 0; }
+}
+
+/* ----- Glassmorphism cards ------------------------------------------------- */
+.section-surface {
+  position: relative;
+  background: linear-gradient(145deg, rgba(24, 24, 27, .78), rgba(24, 24, 27, .46));
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid var(--border);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .05),
+    0 18px 40px -28px rgba(0, 0, 0, .9);
+  transition: background-color .25s, border-color .3s, box-shadow .3s, transform .25s cubic-bezier(.22, 1, .36, 1);
+}
+:root[data-theme=light] .section-surface {
+  background: linear-gradient(145deg, rgba(255, 255, 255, .9), rgba(255, 255, 255, .65));
+  box-shadow: inset 0 1px 0 #fff, 0 12px 30px -22px rgba(9, 9, 11, .35);
+}
+/* Cursor-following spotlight inside each card (--mx/--my set by theme-obsidian.js) */
+.section-surface::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 50%), rgba(225, 29, 72, .16), transparent 48%);
+  opacity: 0;
+  transition: opacity .35s ease;
+}
+@media (hover: hover) {
+  .section-surface:hover { border-color: rgba(225, 29, 72, .45); }
+  .section-surface:hover::after { opacity: 1; }
+}
+
+/* ----- Interactive 3D project cards --------------------------------------- */
+.pcard {
+  transform-style: preserve-3d;
+  will-change: transform;
+  transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform .25s cubic-bezier(.22, 1, .36, 1), box-shadow .3s ease, border-color .3s ease;
+}
+.pcard .pcard-title,
+.pcard .pcard-tech { transform: translateZ(26px); }
+.pcard .pcard-actions { transform: translateZ(14px); }
+@media (hover: hover) {
+  .pcard:hover {
+    transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-6px) scale(1.015);
+    border-color: var(--primary);
+    box-shadow:
+      0 0 0 1px rgba(225, 29, 72, .35),
+      0 24px 50px -22px rgba(225, 29, 72, .55),
+      0 0 60px -22px rgba(225, 29, 72, .45);
+  }
+}
+
+/* ----- Red glow on button hover ------------------------------------------- */
+@media (hover: hover) {
+  .pbtn-primary:hover,
+  a.bg-\[var\(--primary\)\]:hover,
+  button.bg-\[var\(--primary\)\]:hover {
+    filter: brightness(1.1);
+    box-shadow:
+      0 0 0 1px rgba(251, 113, 133, .55),
+      0 0 22px rgba(225, 29, 72, .65),
+      0 0 56px -6px rgba(225, 29, 72, .55);
+  }
+  .pbtn-ghost:hover,
+  .pbtn-soft:hover,
+  .pfilter:hover {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 1px rgba(225, 29, 72, .4), 0 0 24px -4px rgba(225, 29, 72, .5);
+  }
+}
+.pbtn-primary { color: #fff; box-shadow: 0 8px 24px -10px rgba(225, 29, 72, .7); }
+.pfilter[aria-pressed=true] { color: #fff; box-shadow: 0 0 20px -4px rgba(225, 29, 72, .6); }
+
+/* ----- Hero text reveal ---------------------------------------------------- */
+#home h1 { animation: obs-hero-reveal 1.15s cubic-bezier(.22, 1, .36, 1) .15s both; }
+@keyframes obs-hero-reveal {
+  from { opacity: 0; clip-path: inset(0 100% 0 0); filter: blur(14px); transform: translateY(22px); letter-spacing: .06em; }
+  60%  { filter: blur(2px); }
+  to   { opacity: 1; clip-path: inset(0 0 0 0); filter: blur(0); transform: none; letter-spacing: -.025em; }
+}
+#home h1 + p { animation: obs-rise .8s cubic-bezier(.22, 1, .36, 1) .75s both; }
+@keyframes obs-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ----- Section headings: glowing crimson accent ---------------------------- */
+h2 { text-shadow: 0 0 40px rgba(225, 29, 72, .18); }
+:root[data-theme=light] h2 { text-shadow: none; }
+
+/* ----- Particle canvas + cursor glow --------------------------------------- */
+#obs-particles {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+#obs-cursor-glow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 520px;
+  height: 520px;
+  margin: -260px 0 0 -260px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0;
+  background: radial-gradient(circle, rgba(225, 29, 72, .16) 0%, rgba(225, 29, 72, .06) 35%, transparent 68%);
+  transition: opacity .5s ease;
+  will-change: transform;
+}
+#obs-cursor-glow.on { opacity: 1; }
+:root[data-theme=light] #obs-particles { opacity: .5; }
+:root[data-theme=light] #obs-cursor-glow { opacity: 0 !important; }
+@media (hover: none) { #obs-cursor-glow { display: none; } }
+
+/* ----- Page transition: crimson curtain wipe on load ----------------------- */
+.obs-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  background: linear-gradient(120deg, #09090B 0%, #09090B 55%, #7F1D1D 100%);
+  transform-origin: top;
+  animation: obs-curtain 1s cubic-bezier(.77, 0, .175, 1) .1s forwards;
+}
+.obs-curtain::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--primary, #E11D48);
+  box-shadow: 0 0 24px 4px rgba(225, 29, 72, .8);
+}
+@keyframes obs-curtain {
+  0%   { transform: scaleY(1); visibility: visible; }
+  99%  { transform: scaleY(0); visibility: visible; }
+  100% { transform: scaleY(0); visibility: hidden; }
+}
+/* Smooth in-page section transitions */
+html { scroll-padding-top: 5rem; }
+
+/* ----- Respect reduced motion ---------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .obs-curtain, #obs-particles, #obs-cursor-glow { display: none !important; }
+  .gradient-text { animation: none; background-position: 0 0; }
+  #home h1, #home h1 + p { animation: none; }
+  .pcard { transform: none !important; }
+}
+
+/* ----- Responsive safety ----------------------------------------------------- */
+html { overflow-x: clip; }
+@media (max-width: 640px) {
+  .section-surface { -webkit-backdrop-filter: blur(10px) saturate(130%); backdrop-filter: blur(10px) saturate(130%); }
+  #home h1 { animation-duration: .9s; }
+  .obs-curtain { animation-duration: .8s; }
+}
+
+/* ----- Featured work row ----------------------------------------------------- */
+.pcard-feat {
+  border-color: rgba(225, 29, 72, .45);
+  background:
+    linear-gradient(180deg, rgba(225, 29, 72, .10), transparent 42%),
+    linear-gradient(145deg, rgba(24, 24, 27, .78), rgba(24, 24, 27, .46));
+  box-shadow: inset 0 1px 0 rgba(251, 113, 133, .25), 0 18px 40px -28px rgba(225, 29, 72, .5);
+}
+:root[data-theme=light] .pcard-feat {
+  background: linear-gradient(180deg, rgba(190, 18, 60, .07), transparent 42%), #fff;
+}
+.pcard-feat .pcard-main > div:first-child > span:first-child { color: var(--primary-soft); }
