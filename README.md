@@ -1,248 +1,322 @@
-# 🚀 Muhammad Furqan — Developer Portfolio
+<!-- ═══════════════════════════ HEADER BANNER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0F,50:7F1D1D,100:E11D48&height=230&section=header&text=Muhammad%20Furqan&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Developer%20Portfolio%20%E2%80%A2%20Obsidian%20%2B%20Crimson&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Muhammad Furqan — Developer Portfolio" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://furqannewportfolio.netlify.app/](https://furqannewportfolio.netlify.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🌐\_LIVE_PORTFOLIO-Visit_Website-E11D48?style=for-the-badge](https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-Visit_Website-E11D48?style=for-the-badge)" alt="Live Portfolio" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://furqannewportfolio.netlify.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3000&pause=900&color=E11D48&center=true&vCenter=true&width=640&lines=AI%2FML+Developer+%F0%9F%A4%96;Full-Stack+Developer+%F0%9F%92%BB;Computer+Science+Undergraduate+%F0%9F%8E%93;Building+practical+software.+Exploring+AI." alt="Typing SVG" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<strong>AI/ML Developer · Full-Stack Developer · Computer Science Undergraduate\</strong>
-\</p>
+<p align="center">
+  <a href="https://furqannewportfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-Visit_Website-E11D48?style=for-the-badge&labelColor=0B0B0F" alt="Live Portfolio" />
+  </a>
+  <a href="https://app.netlify.com/">
+    <img src="https://img.shields.io/badge/Deployed_on-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white&labelColor=0B0B0F" alt="Netlify" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; A modern, interactive portfolio built to showcase my projects, technical expertise, professional journey, and passion for building intelligent software solutions.
-\</p>
+<p align="center">
+  <a href="https://github.com/furqanzubair209-cell"><img src="https://img.shields.io/badge/GitHub-0B0B0F?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-furqan-228807304/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.fiverr.com/furqan191005"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=flat-square&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
+  <a href="https://www.upwork.com/freelancers/~016a10d73534b30cfe"><img src="https://img.shields.io/badge/Upwork-14A800?style=flat-square&logo=upwork&logoColor=white" alt="Upwork" /></a>
+  <a href="mailto:furqanzubair209@gmail.com"><img src="https://img.shields.io/badge/Email-E11D48?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/furqanzubair209-cell](https://github.com/furqanzubair209-cell)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/muhammad-furqan-228807304/](https://www.linkedin.com/in/muhammad-furqan-228807304/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.fiverr.com/furqan191005](https://www.fiverr.com/furqan191005)">
-&#x20;   \<img src="[https://img.shields.io/badge/Fiverr-1DBF73?style=flat&logo=fiverr&logoColor=white](https://img.shields.io/badge/Fiverr-1DBF73?style=flat\&logo=fiverr\&logoColor=white)" alt="Fiverr" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.upwork.com/freelancers/\~016a10d73534b30cfe](https://www.upwork.com/freelancers/~016a10d73534b30cfe)">
-&#x20;   \<img src="[https://img.shields.io/badge/Upwork-14A800?style=flat&logo=upwork&logoColor=white](https://img.shields.io/badge/Upwork-14A800?style=flat\&logo=upwork\&logoColor=white)" alt="Upwork" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/github/last-commit/furqanzubair209-cell/Muhammad-Furqan-Portfolio?style=flat-square&color=E11D48&labelColor=0B0B0F" alt="Last commit" />
+  <img src="https://img.shields.io/github/repo-size/furqanzubair209-cell/Muhammad-Furqan-Portfolio?style=flat-square&color=E11D48&labelColor=0B0B0F" alt="Repo size" />
+  <img src="https://img.shields.io/github/stars/furqanzubair209-cell/Muhammad-Furqan-Portfolio?style=flat-square&color=E11D48&labelColor=0B0B0F" alt="Stars" />
+  <img src="https://img.shields.io/badge/Theme-Dark_%2F_Light-E11D48?style=flat-square&labelColor=0B0B0F" alt="Theme" />
+  <img src="https://img.shields.io/badge/Responsive-Yes-E11D48?style=flat-square&labelColor=0B0B0F" alt="Responsive" />
+</p>
 
----
+<p align="center">
+  <a href="#-about">About</a> •
+  <a href="#-highlights">Highlights</a> •
+  <a href="#-design-system--obsidian--crimson">Design</a> •
+  <a href="#-portfolio-sections">Sections</a> •
+  <a href="#%EF%B8%8F-tech-stack">Tech Stack</a> •
+  <a href="#-resumes">Resumes</a> •
+  <a href="#-deployment">Deployment</a> •
+  <a href="#-contact">Contact</a>
+</p>
 
-## 🌐 Live Portfolio
-
-\<p align="center">
-&#x20; \<a href="[https://furqannewportfolio.netlify.app/](https://furqannewportfolio.netlify.app/)">
-&#x20;   \<strong>Explore the Portfolio →\</strong>
-&#x20; \</a>
-\</p>
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,100:7F1D1D&height=3&section=header" width="100%" />
 
 ## 📖 About
 
-This repository contains my personal developer portfolio, built to present my technical skills, projects, professional experience, achievements, and development journey through an interactive web experience.
+> **A modern, interactive developer portfolio** built to showcase my projects, technical expertise, professional journey, and passion for building intelligent software solutions.
 
-The website combines a minimal, developer-focused interface with a distinctive **Obsidian + Crimson** visual identity, featuring subtle motion, glowing accents, interactive cards, responsive layouts, and an adaptable theme system.
+This repository contains my personal developer portfolio — a central hub for my work in **Artificial Intelligence**, **Machine Learning**, and **Full-Stack Software Development**.
 
-It serves as a central platform for exploring my work in Artificial Intelligence, Machine Learning, and Full-Stack Software Development.
+The site pairs a minimal, developer-focused interface with a distinctive **Obsidian + Crimson** visual identity: subtle motion, glowing accents, interactive cards, responsive layouts, and an adaptable theme system.
 
----
+<p align="center">
+  <a href="https://furqannewportfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Explore_the_Portfolio_→-0B0B0F?style=for-the-badge&logoColor=E11D48" alt="Explore" />
+  </a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,100:7F1D1D&height=3&section=header" width="100%" />
 
 ## ✨ Highlights
 
-| Feature                      | Description                                                                  |
-| ---------------------------- | ---------------------------------------------------------------------------- |
-| 🎨 Obsidian + Crimson UI     | A distinctive dark aesthetic with crimson accents and refined visual effects |
-| 🌓 Theme Support             | Dark and light theme experience                                              |
-| 📱 Responsive Layout         | Adaptable experience across desktop, tablet and mobile                       |
-| ✨ Ambient Particles          | Subtle animated particle background                                          |
-| 🖱️ Cursor Glow              | Interactive cursor-following visual effect on supported devices              |
-| 🎯 Interactive Cards         | Spotlight effects and dynamic 3D card tilt                                   |
-| 🚀 Project Showcase          | Explore featured software and development projects                           |
-| 💼 Experience                | Professional and development experience presentation                         |
-| 🏆 Achievements              | Certifications, achievements and professional milestones                     |
-| 📄 Resume Viewer             | Interactive resume experience with PDF support                               |
-| 📥 Resume Downloads          | Separate AI/ML and Full-Stack resumes                                        |
-| ♿ Accessibility              | Reduced-motion support and adaptive interaction behavior                     |
-| 🔍 SEO Ready                 | Metadata, canonical URL and social sharing metadata                          |
-| 📱 Mobile Navigation         | Responsive navigation experience                                             |
-| 🛡️ Deployment Configuration | Netlify redirects and HTTP header configuration                              |
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>🎨</h3>
+      <b>Obsidian + Crimson UI</b><br/>
+      <sub>Dark aesthetic with crimson accents and refined visual effects</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🌓</h3>
+      <b>Theme Support</b><br/>
+      <sub>Seamless dark and light theme experience</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>📱</h3>
+      <b>Responsive Layout</b><br/>
+      <sub>Adapts across desktop, tablet and mobile</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>✨</h3>
+      <b>Ambient Particles</b><br/>
+      <sub>Subtle animated crimson particle background</sub>
+    </td>
+    <td align="center">
+      <h3>🖱️</h3>
+      <b>Cursor Glow</b><br/>
+      <sub>Cursor-following glow on supported devices</sub>
+    </td>
+    <td align="center">
+      <h3>🎯</h3>
+      <b>Interactive Cards</b><br/>
+      <sub>Spotlight effects and dynamic 3D tilt</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>🚀</h3>
+      <b>Project Showcase</b><br/>
+      <sub>Featured software and development projects</sub>
+    </td>
+    <td align="center">
+      <h3>📄</h3>
+      <b>Resume Viewer</b><br/>
+      <sub>Interactive in-browser PDF viewer</sub>
+    </td>
+    <td align="center">
+      <h3>📥</h3>
+      <b>Dual Resumes</b><br/>
+      <sub>Separate AI/ML and Full-Stack downloads</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>♿</h3>
+      <b>Accessibility</b><br/>
+      <sub>Reduced-motion support and adaptive interactions</sub>
+    </td>
+    <td align="center">
+      <h3>🔍</h3>
+      <b>SEO Ready</b><br/>
+      <sub>Metadata, canonical URL and social sharing tags</sub>
+    </td>
+    <td align="center">
+      <h3>🛡️</h3>
+      <b>Deploy Config</b><br/>
+      <sub>Netlify redirects and HTTP header rules</sub>
+    </td>
+  </tr>
+</table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,100:7F1D1D&height=3&section=header" width="100%" />
 
 ## 🎨 Design System — Obsidian + Crimson
 
-The portfolio uses a dark-first visual design built around contrast, subtle motion, depth, and clean typography.
+<p align="center">
+  <img src="https://img.shields.io/badge/Obsidian-0B0B0F?style=for-the-badge" alt="Obsidian" />
+  <img src="https://img.shields.io/badge/Deep_Crimson-7F1D1D?style=for-the-badge" alt="Deep Crimson" />
+  <img src="https://img.shields.io/badge/Crimson-E11D48?style=for-the-badge" alt="Crimson" />
+  <img src="https://img.shields.io/badge/Rose-FB7185?style=for-the-badge" alt="Rose" />
+</p>
 
-### Visual Identity
+A **dark-first** visual language built around contrast, subtle motion, depth, and clean typography.
 
-- **Obsidian:** Deep, dark backgrounds for a refined interface.
-- **Crimson:** Red and rose accent tones for highlights and ambient effects.
-- **Glass-inspired surfaces:** Subtle borders, layered surfaces, and card effects.
-- **Typography:** Space Grotesk, Inter, and JetBrains Mono.
-- **Motion:** Smooth transitions and interactive visual feedback.
-- **Adaptive theme:** Light theme support alongside the default dark appearance.
+<table>
+  <tr>
+    <th align="left">🖌️ Visual Identity</th>
+    <th align="left">⚡ Interactive Effects</th>
+  </tr>
+  <tr>
+    <td valign="top">
 
-### Interactive Effects
+- **Obsidian** — deep, dark backgrounds
+- **Crimson** — red & rose accents and ambient glow
+- **Glass surfaces** — subtle borders and layered cards
+- **Typography** — Space Grotesk · Inter · JetBrains Mono
+- **Motion** — smooth transitions and feedback
+- **Adaptive theme** — light mode alongside dark
+
+</td>
+    <td valign="top">
 
 - Ambient floating crimson particles
 - Cursor-following glow
 - Interactive card spotlight
-- 3D tilt effects on project cards
+- 3D tilt on project cards
 - Theme switching
 - Motion-aware behavior
 
----
+</td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,100:7F1D1D&height=3&section=header" width="100%" />
 
 ## 🧩 Portfolio Sections
 
-### 🏠 Home
+| | Section | What you'll find |
+|:-:|:--|:--|
+| 🏠 | **Home** | Introduction to my developer profile, interests, and direction |
+| 👨‍💻 | **About** | Background, education, and development journey |
+| 🛠️ | **Skills** | Programming, software development, and technical capabilities |
+| 💼 | **Experience** | Professional journey and development activities |
+| 🚀 | **Projects** | Featured projects showing real-world implementation |
+| 🏆 | **Certifications** | Achievements, certifications, and learning milestones |
+| 📊 | **GitHub Activity** | Live GitHub activity and developer stats |
+| 📄 | **Resume** | Interactive resume with document access |
+| 📬 | **Contact** | Professional profiles and collaboration links |
 
-An introduction to my developer profile, technical interests, and professional direction.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,100:7F1D1D&height=3&section=header" width="100%" />
 
-### 👨‍💻 About
+## 🛠️ Tech Stack
 
-My background, education, development journey, and interests in software engineering and AI.
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,vite,netlify,git,github&theme=dark" alt="Tech stack icons" />
+  </a>
+</p>
 
-### 🛠️ Skills
+<p align="center">
+  <img src="https://img.shields.io/badge/React-0B0B0F?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/JavaScript-0B0B0F?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/HTML5-0B0B0F?style=for-the-badge&logo=html5&logoColor=E34F26" />
+  <img src="https://img.shields.io/badge/CSS3-0B0B0F?style=for-the-badge&logo=css3&logoColor=1572B6" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0B0B0F?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0B0B0F?style=for-the-badge&logo=framer&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-0B0B0F?style=for-the-badge&logo=vite&logoColor=646CFF" />
+  <img src="https://img.shields.io/badge/Netlify-0B0B0F?style=for-the-badge&logo=netlify&logoColor=00C7B7" />
+  <img src="https://img.shields.io/badge/PDF.js-0B0B0F?style=for-the-badge&logo=adobeacrobatreader&logoColor=E11D48" />
+</p>
 
-An overview of my programming, software development, and technical capabilities.
+<details>
+<summary><b>🔧 Full tooling breakdown</b></summary>
+<br/>
 
-### 💼 Experience
+| Category | Tools |
+|:--|:--|
+| **Framework** | React, Vite |
+| **Language** | JavaScript, HTML5, CSS3 |
+| **Styling** | Tailwind CSS, custom Obsidian theme |
+| **Animation** | Framer Motion |
+| **Documents** | PDF.js |
+| **Icons & Fonts** | Lucide-style icon system, Google Fonts |
+| **Version Control** | Git & GitHub |
+| **Hosting** | Netlify |
 
-A presentation of my professional journey, experience, and development activities.
+</details>
 
-### 🚀 Projects
-
-Featured software projects demonstrating practical implementation, problem-solving, and technical development.
-
-### 🏆 Certifications & Achievements
-
-Professional accomplishments, certifications, and learning milestones.
-
-### 📊 GitHub Activity
-
-GitHub-related activity and developer information.
-
-### 📄 Resume
-
-An interactive resume section with access to my professional documents.
-
-### 📬 Contact
-
-Direct links to my professional profiles and opportunities for collaboration.
-
----
-
-## 🛠️ Technologies & Tools
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge\&logo=framer\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge\&logo=netlify\&logoColor=white)" />
-\</p>
-
-### Core Technologies
-
-- React
-- JavaScript
-- HTML5
-- CSS3
-- Tailwind CSS
-- Framer Motion
-- Vite
-- Netlify
-
-### UI & Development Tools
-
-- Lucide-style icon system
-- Google Fonts
-- Responsive design techniques
-- PDF.js
-- Git & GitHub
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,100:7F1D1D&height=3&section=header" width="100%" />
 
 ## 📄 Resumes
 
-Two resume versions are available directly from the portfolio.
+<p align="center">
+  <a href="./Furqan_AI_ML_Resume.pdf">
+    <img src="https://img.shields.io/badge/🤖_AI%2FML_Resume-Download_PDF-E11D48?style=for-the-badge&labelColor=0B0B0F" alt="AI/ML Resume" />
+  </a>
+  &nbsp;
+  <a href="./Furqan_FullStack_Resume.pdf">
+    <img src="https://img.shields.io/badge/💻_Full--Stack_Resume-Download_PDF-E11D48?style=for-the-badge&labelColor=0B0B0F" alt="Full-Stack Resume" />
+  </a>
+</p>
 
-| Resume               | Download                                                     |
-| -------------------- | ------------------------------------------------------------ |
-| 🤖 AI/ML Resume      | [Furqan_AI_ML_Resume.pdf](./Furqan_AI_ML_Resume.pdf)         |
-| 💻 Full-Stack Resume | [Furqan_FullStack_Resume.pdf](./Furqan_FullStack_Resume.pdf) |
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,100:7F1D1D&height=3&section=header" width="100%" />
 
----
+## 📱 Responsive · ♿ Accessible · ⚡ Fast
 
-## 📱 Responsive Experience
-
-The portfolio is designed to adapt to different screen sizes and interaction environments.
+<table>
+  <tr>
+    <th align="center">📱 Responsive</th>
+    <th align="center">♿ Accessibility</th>
+    <th align="center">⚡ Performance</th>
+  </tr>
+  <tr>
+    <td valign="top">
 
 - 💻 Desktop
 - 🖥️ Large displays
-- 📱 Smartphones
 - 📟 Tablets
+- 📱 Smartphones
 
-Responsive navigation, typography, layout spacing, cards, and interactive elements adapt to the viewport.
+</td>
+    <td valign="top">
 
----
-
-## ♿ Accessibility & Performance
-
-Accessibility and usability are considered throughout the design.
-
-- Reduced-motion preference support
-- Responsive layouts
+- Reduced-motion support
 - Adaptive pointer effects
 - Semantic metadata
-- Theme adaptability
 - Mobile-friendly navigation
-- Lightweight standalone visual effects
-- Optimized production assets
-- PDF rendering support
 
----
+</td>
+    <td valign="top">
+
+- Lightweight visual effects
+- Optimized production assets
+- Code-split modals
+- Efficient PDF rendering
+
+</td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,100:7F1D1D&height=3&section=header" width="100%" />
 
 ## 🚀 Deployment
 
-The portfolio is deployed using **Netlify**.
+Deployed on **Netlify** with SPA routing and custom headers.
 
-### Deployment Configuration
+| File / Folder | Purpose |
+|:--|:--|
+| `_redirects` | Single-page application routing |
+| `_headers` | HTTP headers and caching rules |
+| `index.html` | Main application entry point |
+| `assets/` | Production CSS & JavaScript bundles |
+| `pdfjs/` | PDF rendering resources |
 
-The repository includes:
-
-- `_redirects` — Single-page application routing configuration.
-- `_headers` — HTTP headers and caching configuration.
-- `index.html` — Main application entry point.
-- `assets/` — Production CSS and JavaScript assets.
-- `pdfjs/` — PDF rendering resources.
-
----
-
-## 📂 Repository Structure
+<details>
+<summary><b>📂 Repository structure</b></summary>
+<br/>
 
 ```text
 Muhammad-Furqan-Portfolio/
 │
-├── index.html
-├── _headers
-├── _redirects
-├── favicon.svg
-├── icons.svg
-├── og-image.png
+├── 📄 index.html
+├── ⚙️ _headers
+├── ⚙️ _redirects
+├── 🎨 favicon.svg
+├── 🎨 icons.svg
+├── 🖼️ og-image.png
 │
-├── Furqan_AI_ML_Resume.pdf
-├── Furqan_FullStack_Resume.pdf
+├── 📑 Furqan_AI_ML_Resume.pdf
+├── 📑 Furqan_FullStack_Resume.pdf
 │
-├── assets/
+├── 📁 assets/
 │   ├── index-*.js
 │   ├── index-*.css
 │   ├── theme-obsidian.js
@@ -250,56 +324,71 @@ Muhammad-Furqan-Portfolio/
 │   ├── ResumeModal-*.js
 │   └── ProjectModal-*.js
 │
-└── pdfjs/
+└── 📁 pdfjs/
     ├── pdf.min.js
     ├── pdf.worker.min.js
     └── license.txt
 ```
 
----
+</details>
 
-## 🔗 Connect With Me
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,100:7F1D1D&height=3&section=header" width="100%" />
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/furqanzubair209-cell](https://github.com/furqanzubair209-cell)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore_My_Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/muhammad-furqan-228807304/](https://www.linkedin.com/in/muhammad-furqan-228807304/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.fiverr.com/furqan191005](https://www.fiverr.com/furqan191005)">
-&#x20;   \<img src="[https://img.shields.io/badge/Fiverr-Hire_Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white](https://img.shields.io/badge/Fiverr-Hire_Me-1DBF73?style=for-the-badge\&logo=fiverr\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.upwork.com/freelancers/\~016a10d73534b30cfe](https://www.upwork.com/freelancers/~016a10d73534b30cfe)">
-&#x20;   \<img src="[https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white](https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge\&logo=upwork\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+## 📊 GitHub Stats
 
----
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=furqanzubair209-cell&show_icons=true&hide_border=true&bg_color=0B0B0F&title_color=E11D48&icon_color=E11D48&text_color=E5E7EB" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=furqanzubair209-cell&layout=compact&hide_border=true&bg_color=0B0B0F&title_color=E11D48&text_color=E5E7EB" alt="Top Languages" />
+</p>
 
-## 📧 Contact
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=furqanzubair209-cell&hide_border=true&background=0B0B0F&ring=E11D48&fire=E11D48&currStreakLabel=E11D48&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub Streak" />
+</p>
 
-**Muhammad Furqan**
-AI/ML Developer | Full-Stack Developer | Computer Science Undergraduate
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,100:7F1D1D&height=3&section=header" width="100%" />
 
-📧 **Email:** [furqanzubair209@gmail.com](mailto\:furqanzubair209@gmail.com)
+## 📬 Contact
 
-### Open to
+<div align="center">
 
-- 💼 Internship Opportunities
-- 🚀 Freelance Projects
-- 🤝 Collaborations
-- 💻 Software Development Opportunities
-- 🤖 AI & Machine Learning Projects
+### **Muhammad Furqan**
+**AI/ML Developer · Full-Stack Developer · Computer Science Undergraduate**
 
----
+📧 [furqanzubair209@gmail.com](mailto:furqanzubair209@gmail.com)
 
-\<p align="center">
-&#x20; \<a href="[https://furqannewportfolio.netlify.app/](https://furqannewportfolio.netlify.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🚀\_Explore_My_Portfolio-E11D48?style=for-the-badge](https://img.shields.io/badge/🚀_Explore_My_Portfolio-E11D48?style=for-the-badge)" />
-&#x20; \</a>
-\</p>
+<br/>
 
-\<p align="center">   \<strong>Building practical software. Exploring AI. Creating solutions.\</strong> \</p>
+| 💼 Internships | 🚀 Freelance | 🤝 Collaborations | 💻 Software Dev | 🤖 AI & ML |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ Open | ✅ Open | ✅ Open | ✅ Open | ✅ Open |
 
-\<p align="center">   ⭐ If you find my work interesting, consider starring this repository! \</p>
+<br/>
+
+<a href="https://github.com/furqanzubair209-cell"><img src="https://img.shields.io/badge/GitHub-Explore_My_Projects-0B0B0F?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/muhammad-furqan-228807304/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<br/>
+<a href="https://www.fiverr.com/furqan191005"><img src="https://img.shields.io/badge/Fiverr-Hire_Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" /></a>
+<a href="https://www.upwork.com/freelancers/~016a10d73534b30cfe"><img src="https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white" /></a>
+
+</div>
+
+<br/>
+
+<p align="center">
+  <a href="https://furqannewportfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/🚀_Explore_My_Portfolio-E11D48?style=for-the-badge&labelColor=0B0B0F" alt="Explore My Portfolio" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Building practical software. Exploring AI. Creating solutions.</i>
+</p>
+
+<p align="center">
+  ⭐ <b>If you find my work interesting, consider starring this repository!</b> ⭐
+</p>
+
+<!-- ═══════════════════════════ FOOTER BANNER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E11D48,50:7F1D1D,100:0B0B0F&height=130&section=footer" width="100%" />
+</p>
